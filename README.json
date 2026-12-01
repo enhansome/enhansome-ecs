@@ -72,7 +72,7 @@
                 "open_issues": 1,
                 "owner": "sil-org",
                 "repo": "ecs-deploy",
-                "stars": 1976,
+                "stars": 1977,
                 "topics": [
                   "aws-ecs",
                   "continuous-deployment",
@@ -119,7 +119,7 @@
                 "open_issues": 29,
                 "owner": "kayac",
                 "repo": "ecspresso",
-                "stars": 1149,
+                "stars": 1150,
                 "topics": [
                   "aws",
                   "deployment",
@@ -913,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:38:33.393Z",
+    "last_updated": "2026-12-01T09:52:20.555Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome ECS guides, development tools, and resources",
